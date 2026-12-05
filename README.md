@@ -1,5 +1,34 @@
 <img src="https://ik.imagekit.io/1922msu/msulogo.png" width="300">
 
+# Inuka Hulathduwage | CMPS 3603 Portfolio
+
+I am a student at MSU Texas completing CMPS 3603, Programming for Data Science. I am interested in using programming and data analysis to investigate real-world questions. This repository records my coursework using Python, Jupyter, Pandas, and data visualization.
+
+The course covers core Python, notebook workflows, data cleaning and analysis, descriptive statistics, and communicating results with charts.
+
+## Coursework Index
+
+| Module | Topics | Completed work |
+| --- | --- | --- |
+| 01 Scalar Types and Control Flow | Values, types, and decisions | [Module 01](03-Completed/01-Scalar_Types_and_Control_Flow/README.md) |
+| 02 Strings and Text | String operations and formatting | [Module 02](03-Completed/02-Strings_and_Text/README.md) |
+| 03 Python Containers | Lists, tuples, dictionaries, and JSON | [Module 03](03-Completed/03-Python_Containers/README.md) |
+| 03b Containers to Functions | Data structures, functions, and pipelines | [Module 03b](03-Completed/03b-Containers_to_Functions/README.md) |
+| 04 More Functions and Loops | Function arguments, loops, and files | [Module 04](03-Completed/04-More_Functions_and_Loops/README.md) |
+| 05 Foundations | Jupyter, files, data input/output, plotting, and timing | [Module 05](03-Completed/05-Foundations/README.md) |
+| 06 Working with Data | Pandas, cleaning, filtering, and grouping | [Module 06](03-Completed/06-Working_with_Data_Adv/README.md) |
+| 07 Describing Data | Statistics, group comparisons, and correlation | [Module 07](03-Completed/07-Describing_Data/README.md) |
+| 08 Visualizing Data | Matplotlib, Seaborn, and chart design | [Module 08](03-Completed/08-Visualizing_Data/README.md) |
+
+## Repository Organization
+
+- `02-Assignments/` contains the instructor-provided source material.
+- `03-Completed/` contains my submitted module work, notebooks, quizzes, worksheets, and required output files.
+- `04-Resources/` contains course datasets, books, and archived material.
+- `Work/` is a local working area and is not part of the submitted portfolio.
+
+---
+
 # **Programming for Data Science - Fall 2026**
 
 # 1. Course Information
@@ -147,8 +176,8 @@ Each module folder contains numbered notebooks, a `README.md`, `glossary.md`, `q
 | 04  | [More Functions and Loops](02-Assignments/04-More_Functions_and_Loops/)              | Default and keyword arguments, returning tuples, scope, `while`/`break`/`continue`, `with`, `try`/`except`   |
 | 05  | [Foundations](02-Assignments/05-Foundations/)                                        | Magics, notebook workflow, getting help, Markdown, files and paths, data I/O, plotting basics, timing        |
 | 06  | [Working with Data](02-Assignments/06-Working_with_Data_Adv/)                        | Pandas `Series`/`DataFrame`, loading and exploring, indexing, cleaning, column operations, sorting, grouping |
-| 07  | Describing Data _(coming soon)_                                                      | Data types vs. dtypes, center and spread, skew and outliers, comparing groups, correlation, penguins lab     |
-| 08  | Visualizing Data _(coming soon)_                                                     | Object-oriented Matplotlib, pandas plotting, Seaborn distributions and relationships, chart design, lab      |
+| 07  | [Describing Data](03-Completed/07-Describing_Data/README.md)                          | Data types vs. dtypes, center and spread, skew and outliers, comparing groups, correlation, penguins lab     |
+| 08  | [Visualizing Data](03-Completed/08-Visualizing_Data/README.md)                        | Object-oriented Matplotlib, pandas plotting, Seaborn distributions and relationships, chart design, lab      |
 
 ## Major Course Themes
 

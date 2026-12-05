@@ -32,6 +32,11 @@ Each notebook ends with an optional **🔥 Challenge** section — a harder vari
 - [glossary.md](glossary.md) — key terms
 - [quiz.md](quiz.md) — 22-question self-check with an answer key
 - [worksheet.md](worksheet.md) — practice problems and reflection prompts
-- [scalar_types_and_control_flow.csv](scalar_types_and_control_flow.csv) — D2L-importable question bank for graded quizzes (separate from `quiz.md`, which is for self-study)
+
+The source README refers to a D2L question-bank CSV that is absent from both the assignment and completed folders. It is not included here because no original file was provided.
 
 **After this:** [02-Strings_and_Text](../02-Strings_and_Text/README.md)
+
+## Personal Reflection
+
+I learned to treat values according to their types instead of assuming that something typed by a user is already ready for arithmetic. Converting input deliberately and checking conditions helped me understand how a program moves through different branches. The comparisons with C++ connected familiar ideas to Python's syntax. I want to keep practicing how combined conditions and nested decisions affect which branch runs.

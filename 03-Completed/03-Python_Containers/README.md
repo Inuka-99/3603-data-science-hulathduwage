@@ -38,3 +38,7 @@ Each notebook ends with an optional **🔥 Challenge** section — a harder vari
 
 **Before this:** [02-Strings_and_Text](../02-Strings_and_Text/README.md)  
 **After this:** [03b-Containers_to_Functions](../03b-Containers_to_Functions/README.md)
+
+## Personal Reflection
+
+The examples helped me see that a container should match how I need to use the data: lists for ordered collections I may change, tuples for fixed groupings, and dictionaries for named lookups. Using choices such as my favorite movies and book made those differences easier to remember. The shared-reference examples also showed me that two names can point to the same mutable object, so a change through one name can appear through the other. I want to keep checking mutability and data shape when working with nested collections.

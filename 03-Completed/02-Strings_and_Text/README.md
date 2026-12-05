@@ -35,3 +35,7 @@ Each notebook ends with an optional **🔥 Challenge** section — a harder vari
 
 **Before this:** [01-Scalar_Types_and_Control_Flow](../01-Scalar_Types_and_Control_Flow/README.md)  
 **After this:** [03-Python_Containers](../03-Python_Containers/README.md)
+
+## Personal Reflection
+
+I now think of strings as values I transform to make a new result, rather than objects I edit in place. Indexing and slicing helped me work with parts of text, while methods such as `split()` and `join()` made cleanup and rearrangement more practical. F-strings also showed me how formatting affects readability and displayed precision. I want to keep practicing method chaining and choosing a format that fits the value being shown.

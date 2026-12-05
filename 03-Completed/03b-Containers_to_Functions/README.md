@@ -71,3 +71,7 @@ What comes out?
 
 **Before this:** [03-Python_Containers](../03-Python_Containers/README.md)  
 **After this:** [04-More_Functions_and_Loops](../04-More_Functions_and_Loops/README.md) (default and keyword arguments, scope, `while` loops, reading files)
+
+## Personal Reflection
+
+The Accumulate, Count, and Filter patterns gave me a way to describe what a loop is doing before I write it. Tracing nested data and function calls also made it easier to follow what goes into a function and what comes back from it. I prefer small functions with clear input/output contracts because I can test each step before connecting a pipeline. The partner mystery-function exchange and team pipeline activity are still separate tasks and are not represented as completed here.

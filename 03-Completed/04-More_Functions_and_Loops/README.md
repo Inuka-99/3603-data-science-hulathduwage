@@ -42,3 +42,7 @@ Each notebook ends with an optional **🔥 Challenge** section. Skipping it won'
 **After this:** [05-Foundations](../05-Foundations/README.md)
 
 > The previous `04-Functions` and `05-Loops_and_Iteration` modules are archived in [04-Resources/Archive](../../04-Resources/Archive/). `*args` / `**kwargs`, type-based behavior, `enumerate()` / `zip()`, and nested loops are all still there if you want extra reading.
+
+## Personal Reflection
+
+Keyword arguments make a call easier for me to scan because I can see what each value means instead of relying on its position. Hand-tracing the `while` loop helped me separate each condition check from the values printed by the loop body; the sequence printed 1, 3, and 9 before the loop exited at 27. The file exercises connected loops with practical steps such as skipping malformed lines and handling a missing file. I still want to practice the worksheet's remaining paper problems and explain the function and error-handling ideas in my own words.

@@ -42,4 +42,10 @@
 
 .* 
 !.gitignore
-!.git 
+!.git
+
+# Local working copies and generated Python/checker artifacts
+Work/
+**/__pycache__/
+*.py[cod]
+coursework-check-results.txt
