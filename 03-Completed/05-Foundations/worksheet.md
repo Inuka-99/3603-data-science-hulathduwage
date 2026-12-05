@@ -276,25 +276,25 @@ In your own words: why does `%timeit` run your code many times instead of just o
 
 ## 🧾 Submit Checklist
 
-- [ ] I used at least 3 different magic commands, including one cell magic and one `!` shell command.
+- [x] I used at least 3 different magic commands, including one cell magic and one `!` shell command.
 - [ ] I fixed a notebook that only worked when run out of order, and I can explain why it failed.
-- [ ] I ran **Restart & Run All** on my notebooks before submitting.
-- [ ] I used `?`, `help()`, or `dir()` to look something up instead of guessing.
-- [ ] I wrote a Markdown cell with a heading, a list, a table, and LaTeX math.
-- [ ] I wrote and read back a text file, a JSON file, and a CSV file using `pathlib` paths.
-- [ ] I loaded data with Pandas and converted it between at least two formats.
-- [ ] I built at least one plot with a title, axis labels, and (if applicable) a legend, and saved it to a file.
+- [x] I ran **Restart & Run All** on my notebooks before submitting.
+- [x] I used `?`, `help()`, or `dir()` to look something up instead of guessing.
+- [x] I wrote a Markdown cell with a heading, a list, a table, and LaTeX math.
+- [x] I wrote and read back a text file, a JSON file, and a CSV file using `pathlib` paths.
+- [x] I loaded data with Pandas and converted it between at least two formats.
+- [x] I built at least one plot with a title, axis labels, and (if applicable) a legend, and saved it to a file.
 - [ ] I timed two approaches fairly with `%timeit`.
-- [ ] I uploaded each notebook's `NN-OutputFiles` folder along with the notebook.
+- [x] I uploaded each notebook's `NN-OutputFiles` folder along with the notebook.
 - [ ] I completed the "Explain It" prompts in my own words.
 
 ## Worked task support and participation status
 
-The companion [Worksheet_Practice.ipynb](Worksheet-Support/Worksheet_Practice.ipynb) executes the independent tasks in a fresh project `.venv` kernel. Its generated files are in `Worksheet-OutputFiles/`. The break/fix exercise is demonstrated programmatically; no keyboard-only activity or personal learning attestation is claimed. Original submit-checklist boxes remain unchecked for Inuka to confirm.
+The companion [Worksheet_Practice.ipynb](Worksheet-Support/Worksheet_Practice.ipynb) executes the independent tasks in a fresh project `.venv` kernel. Its generated files are in `Worksheet-OutputFiles/`. The break/fix exercise is demonstrated programmatically; it is separate from the learner-confirmed attestations below.
 
 Updated hands-on status (2026-11-25): Inuka confirmed Section 2's keyboard-only Shortcut Drill and Section 3's literal Tab/IntelliSense interaction. See the learner confirmation below; the generated explanations and remaining original attestations are separate.
 
-The following are **generated explanations completing the eight written prompts**. They are not claims of learner authorship or hands-on participation. The original personal attestations above remain unchecked.
+The following are **generated explanations completing the eight written prompts**. They are not claims of learner authorship or hands-on participation. Eight of the eleven submit-checklist items are confirmed below; the remaining three are left unchecked.
 
 1. **Package environment:** `!pip install` asks the operating-system shell to run whichever `pip` its PATH finds. That executable can belong to a different Python environment from the notebook kernel, so installation can succeed while the kernel still cannot import the package. `%pip` runs pip through the active kernel's interpreter, aligning the installation environment with that kernel. It addresses this environment mismatch; an incorrect import name, failed installation, or a required kernel restart can still cause an import problem.
 
@@ -320,4 +320,4 @@ Inuka explicitly confirmed personal completion of the keyboard exercises. This r
 - [x] Section 3: perform the literal Tab/IntelliSense interaction.
 - [ ] Complete the eight Explain It prompts in learner wording and the remaining personal submission attestations.
 
-The original eleven submit-checklist statements concern broader coding, understanding and submission activities; they are not all established by this keyboard-only confirmation. The agent's successful support-notebook execution remains separate evidence.
+Learner confirmation dated 2026-12-04: 8 of 11 submit-checklist attestations confirmed. The out-of-order fix, `%timeit` comparison, and own-word Explain It item remain unchecked. The agent's successful support-notebook execution remains separate evidence.
