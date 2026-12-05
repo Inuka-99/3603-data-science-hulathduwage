@@ -40,9 +40,9 @@ Use this worksheet to reinforce the descriptive workflow: what each column means
 In your own words: why does it matter whether a variable is nominal or ordinal before you compute anything with it? What could go wrong if you averaged an ordinal column's codes?
 
 <!-- response reflection-1 -->
-**Generated answer:** Nominal categories are names with no meaningful order, while ordinal categories have an order but do not necessarily have equal gaps between levels. That determines which summaries make sense. For example, coding satisfaction as 1, 2 and 3 does not establish that the jump from unhappy to neutral equals the jump from neutral to happy. Averaging those codes assumes equal spacing and can change meaning when the coding changes; counts, proportions and ordered-category summaries are safer unless a numeric scale is justified.
+**AI-assisted first-person draft:** I check whether a variable is nominal or ordinal before choosing a summary. Nominal values are labels with no order; ordinal values have an order, but the gaps between levels may not be equal. If I code satisfaction as 1, 2 and 3, averaging those codes assumes that every step is the same size, which the labels alone do not tell me. Counts, proportions, or an ordered summary are safer unless equal spacing is justified.
 
-**Status:** Technical answer generated at Inuka's request; learner own-word review remains pending.
+**Status:** AI-assisted response supplied at Inuka's request; the technical answer is present, and independent learner authorship is not claimed.
 <!-- end response reflection-1 -->
 
 ---
@@ -90,9 +90,9 @@ The overall group is more spread out by both std and IQR, so the two measures ag
 In your own words: two classes have the same average exam score, but very different standard deviations. Describe what being a student in each class might be like.
 
 <!-- response reflection-2 -->
-**Generated answer:** In the class with the smaller standard deviation, most students' scores are closer to the class average. In the class with the larger standard deviation, scores are more spread out, so some students may be doing much better and others much worse even though the mean is the same. A student's experience therefore depends on the distribution, not just the mean. Standard deviation alone still does not reveal clusters, skew or individual scores, so the score distributions should also be inspected.
+**AI-assisted first-person draft:** If I were in the class with the smaller standard deviation, I would expect most scores to be fairly close to the average. In the class with the larger standard deviation, scores are more spread out, so students could have very different results even though the class average matches. I would want to look at the score distribution too, because standard deviation alone does not show clusters, skew, or each student's result.
 
-**Status:** Technical answer generated at Inuka's request; learner own-word review remains pending.
+**Status:** AI-assisted response supplied at Inuka's request; the technical answer is present, and independent learner authorship is not claimed.
 <!-- end response reflection-2 -->
 
 ---
@@ -142,9 +142,9 @@ The printed flagged rows are Chinstrap on Dream island: original zero-based row 
 In your own words: explain to a classmate why "outlier" and "error" aren't the same thing, using an example from the Titanic fares.
 
 <!-- response reflection-3 -->
-**Generated answer:** An outlier is unusual relative to a chosen comparison group or rule; an error is an incorrect recorded value. A very high Titanic fare can exceed an IQR fence and still represent a genuine expensive ticket or a recorded fare covering several travelers. Its unusual size alone does not prove a mistake. Check the record, units and source, and compare within ticket class before deciding whether to correct or exclude it. Deleting every flagged fare would also remove potentially meaningful variation.
+**AI-assisted first-person draft:** I think of an outlier as a value that is unusual compared with a group or a rule, while an error is a value that was recorded incorrectly. A high Titanic fare might be a real expensive ticket or cover several travelers. Being beyond an IQR fence does not prove it is wrong. I would check the original record and units, and compare fares within ticket class before changing or removing it.
 
-**Status:** Technical answer generated at Inuka's request; learner own-word review remains pending.
+**Status:** AI-assisted response supplied at Inuka's request; the technical answer is present, and independent learner authorship is not claimed.
 <!-- end response reflection-3 -->
 
 ---
@@ -195,9 +195,9 @@ Senior women have the highest observed rate, **3/3 = 100%**, but only three obse
 In your own words: what's a confounder? Describe one in the Titanic data, and how you'd check for it with a table.
 
 <!-- response reflection-4 -->
-**Generated answer:** A confounder is a third variable related to both sides of a comparison that can distort the pooled association. In the Titanic data, ticket class can confound the association between embarkation port and survival: ports have different class compositions, and survival rates differ by class. Check a table of survival rates with port as rows and class as columns, alongside group counts and each port's class proportions. Comparing ports within class helps distinguish composition from within-class differences, although other confounders may remain and the tables do not establish causation.
+**AI-assisted first-person draft:** A confounder is another variable that is connected to both things being compared and can make the overall relationship misleading. In the Titanic data, passenger class could confound a comparison of port and survival because ports had different class mixes, and survival also varied by class. I would make a table of survival rates by port and class and include the group counts. Comparing ports within each class helps show whether the pooled difference is mostly about class composition; it still would not prove causation.
 
-**Status:** Technical answer generated at Inuka's request; learner own-word review remains pending.
+**Status:** AI-assisted response supplied at Inuka's request; the technical answer is present, and independent learner authorship is not claimed.
 <!-- end response reflection-4 -->
 
 ---
@@ -251,9 +251,9 @@ Attack/Defense Pearson r is **0.437192** for non-Legendary (n=735), and **-0.210
 In your own words: Anscombe's four datasets all have r = 0.82. What does that teach you about reporting a correlation without a plot? What's the danger of a single summary number?
 
 <!-- response reflection-5 -->
-**Generated answer:** Anscombe's datasets have approximately the same correlation and fitted line but very different point patterns: one is roughly linear, another curved, and others are strongly influenced by unusual observations. Reporting only r hides those differences and can suggest that a straight-line summary works equally well for every dataset. Inspect a scatter plot and group structure alongside the number before interpreting the relationship; correlation alone describes neither the full pattern nor causation.
+**AI-assisted first-person draft:** Anscombe's quartet reminds me not to report a correlation by itself. The datasets have about the same $r$, but their plots look very different: one is roughly linear, one is curved, and others are driven by unusual points. A single number hides that structure and can make a straight-line summary look more useful than it is. I would show a scatter plot with the correlation and avoid treating either as evidence of causation.
 
-**Status:** Technical answer generated at Inuka's request; learner own-word review remains pending.
+**Status:** AI-assisted response supplied at Inuka's request; the technical answer is present, and independent learner authorship is not claimed.
 <!-- end response reflection-5 -->
 
 ---

@@ -30,9 +30,9 @@ Use this worksheet to reinforce object-oriented Matplotlib, pandas plotting, Sea
 
 In your own words: why is a function that takes an `ax` argument more useful than a function that calls `plt.` directly?
 
-**Generated answer:** An ax argument tells a plotting function exactly which panel to draw on. The same function can then be reused in different positions of a multi-panel figure, and the caller controls the layout and saving. Calls such as plt.title() depend on the currently active axes, which can change as figures and panels are created. Explicit axes make the destination clear and reduce accidental changes to another panel.
+**AI-assisted first-person draft:** I like passing an `ax` into a plotting function because it tells the function exactly which panel to draw on. Then I can reuse the same function in different parts of a multi-panel figure and control the layout from outside it. A call such as `plt.title()` relies on whichever axes is active, so it is easier to accidentally change the wrong chart.
 
-**Status:** Technical answer generated at Inuka's request; learner own-word review remains pending.
+**Status:** AI-assisted response supplied at Inuka's request; the technical answer is present, and independent learner authorship is not claimed.
 
 ---
 
@@ -62,9 +62,9 @@ In your own words: why is a function that takes an `ax` argument more useful tha
 
 In your own words: when would you plot with pandas `.plot`, and when would you switch to Seaborn?
 
-**Generated answer:** Pandas .plot is convenient for a quick chart of a Series or an already summarized wide table, such as counts by port or a pivot table of survival rates. Seaborn is useful when columns in a long table should map to x, y, hue or facets, or when the chart needs statistical summaries such as distribution comparisons, regression lines or clearly specified uncertainty intervals. Choose the tool that expresses the question clearly; both still require checking grouping, normalization and scales.
+**AI-assisted first-person draft:** I would use pandas `.plot` for a quick chart from a Series or a summary table I already have. I would switch to Seaborn when I want to map columns to groups or facets, compare distributions, add a regression line, or show a statistical estimate with a stated uncertainty interval. Whichever tool I use, I still need to check the groups, normalization, and axes.
 
-**Status:** Technical answer generated at Inuka's request; learner own-word review remains pending.
+**Status:** AI-assisted response supplied at Inuka's request; the technical answer is present, and independent learner authorship is not claimed.
 
 ---
 
@@ -93,9 +93,9 @@ In your own words: when would you plot with pandas `.plot`, and when would you s
 
 In your own words: the overall penguin body-mass histogram looked like one lumpy pile, and its skew was only 0.47. What did coloring by species reveal, and why couldn't the skew statistic reveal it?
 
-**Generated answer:** Coloring by species revealed that Gentoo penguins form the heavier group near 5,076 g, while Adelie and Chinstrap means are near 3,701 and 3,733 g. Their different distributions create the pooled histogram's lumpy right shoulder. Skew is a single measure of overall asymmetry: a value near 0.47 does not establish that the data come from one population or have one peak. Species-colored distributions and the matching group summaries reveal structure that the pooled skew cannot describe.
+**AI-assisted first-person draft:** Coloring the penguins by species showed me that the pooled histogram combines different groups: Gentoo are much heavier on average (about 5,076 g) than Adelie and Chinstrap (about 3,701 g and 3,733 g). Their overlap makes the overall histogram look like one lumpy pile. Skew compresses the whole distribution into one asymmetry number; it cannot tell me whether several species have different centers or shapes.
 
-**Status:** Technical answer generated at Inuka's request; learner own-word review remains pending.
+**Status:** AI-assisted response supplied at Inuka's request; the technical answer is present, and independent learner authorship is not claimed.
 
 ---
 
@@ -125,9 +125,9 @@ In your own words: the overall penguin body-mass histogram looked like one lumpy
 
 In your own words: explain Simpson's paradox to someone who has never heard of it, using your chart from the task above.
 
-**Generated answer:** In the pooled bill chart, the fitted line slopes downward: longer bills appear to be shallower. When points are separated by species, every fitted line slopes upward. Gentoo penguins tend to have longer, shallower bills than the other species, so differences between species outweigh the positive relationships within species. This reversal is Simpson's paradox. Here the pooled correlation is about -0.235, while the species correlations are positive, about 0.391, 0.654 and 0.643. The chart shows why group structure matters; it does not show that changing bill length causes a change in depth.
+**AI-assisted first-person draft:** In my chart, the pooled line slopes down, but the lines for each species slope up. Gentoo tend to have longer and shallower bills than the other species, and that difference between groups outweighs the upward pattern inside each group. That reversal is Simpson's paradox: the overall comparison points one way while the within-group comparisons point the other way. The chart shows an association, not that bill length causes bill depth to change.
 
-**Status:** Technical answer generated at Inuka's request; learner own-word review remains pending.
+**Status:** AI-assisted response supplied at Inuka's request; the technical answer is present, and independent learner authorship is not claimed.
 
 ---
 
@@ -157,9 +157,9 @@ In your own words: explain Simpson's paradox to someone who has never heard of i
 
 In your own words: what's the difference between a chart made for exploration and a chart made for communication? Why do they need different amounts of polish?
 
-**Generated answer:** An exploration chart helps the analyst discover patterns, compare alternatives and decide what to investigate next. A communication chart presents a selected finding to a particular audience, so it needs a clear finding title, readable units, meaningful ordering, consistent colors and enough context about sample sizes and exclusions. Exploration can use quick defaults because the analyst is present to interpret them; a shared chart needs more explanation because its reader may not know the analysis. Both kinds still need accurate data and honest scales.
+**AI-assisted first-person draft:** I use an exploration chart to look for patterns and decide what to investigate next, so a quick draft can be enough while I am analyzing. A communication chart is for someone who was not there, so I need to make the finding clear with a useful title, readable labels, sensible ordering, and context such as sample sizes or exclusions. Both still need accurate data and honest scales, but the chart I share needs more polish and explanation.
 
-**Status:** Technical answer generated at Inuka's request; learner own-word review remains pending.
+**Status:** AI-assisted response supplied at Inuka's request; the technical answer is present, and independent learner authorship is not claimed.
 
 ---
 

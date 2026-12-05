@@ -22,7 +22,7 @@ What does each call return?
 
 > 🤖 **Explain It:** Why are keyword arguments easier to read than positional ones in a call like `price(100, 0, 10)`?
 
-**Explanation (generated):** Keywords name the purpose of each value, making `tax=0` and `discount=10` clearer than two unexplained numbers. For example, `price(100, tax=0, discount=10)` makes it clear that the amount is 100, no tax is added, and 10 is subtracted as a discount. In `price(100, 0, 10)`, the reader has to remember the parameter order to identify those meanings. Keyword arguments also let a caller omit a parameter whose default is wanted: `price(100, discount=10)` retains the default tax instead of accidentally putting 10 in the tax position.
+**AI-assisted first-person draft:** I find keyword arguments easier to read because the names tell me what each value means. `price(100, tax=0, discount=10)` is clearer than `price(100, 0, 10)`, where I have to remember the parameter order. I can also skip an argument when I want its default: `price(100, discount=10)` keeps the default tax rate and applies the discount.
 
 ---
 
@@ -45,7 +45,7 @@ print(count, result)
 
 > 🤖 **Explain It:** Describe the "room with two doors" model of a function in your own words.
 
-**Explanation (generated):** Think of a function call as entering a room through an input door: arguments are bound to the function's parameter names. The function works with those names and other local variables inside the room, then `return` sends a result back through the output door to the caller. In this example, the local parameter `count` initially refers to 0; `count = count + 1` rebinds that local name to 1. Returning 1 makes `result` become 1, but does not reassign the outer `count`, so the printed values are `0 1`. The room analogy is about scope, not automatic copying: a function can still mutate a list passed to it unless its code avoids doing so.
+**AI-assisted first-person draft:** I picture a function call as entering a room through an input door: the arguments come in and get names called parameters. Inside, the function can use its own local names. The `return` is the output door that sends a result back to the code that called it. Here the local `count` changes from 0 to 1 and returns 1, but that does not change the outer `count`, so the print shows `0 1`. The room is an analogy for scope, not a promise that every input is copied; a function can still change a list passed into it.
 
 ---
 
@@ -104,9 +104,9 @@ Tom,cat
 
 > 🤖 **Explain It:** When is `try` / `except` a good idea, and when does it just hide bugs?
 
-**Explanation (generated):** Use `try` / `except` when a specific operation can fail in an expected way and the program has a sensible response. For example, catch `FileNotFoundError` around opening an optional input file and report which file is missing, or catch `ValueError` around a conversion when an invalid value should be rejected. Keep the protected block small and catch the exception types that the recovery actually handles. A broad `except Exception: pass` around an entire file-processing pipeline can hide a misspelled variable, an incorrect data structure, or a parsing defect and make incomplete output appear successful. Unexpected failures should normally propagate, or be re-raised after adding useful context, rather than being silently treated as valid empty data.
+**AI-assisted first-person draft:** I use `try` / `except` when I expect a particular problem and know how the program should respond, such as reporting a missing optional file or rejecting text that cannot be converted to a number. I keep the `try` block small and catch the specific error I can handle. A broad `except Exception: pass` can hide a typo or broken parsing and make incomplete results look successful, so I would rather let an unexpected error show up or add context and raise it again.
 
-**Practice note (original preparation):** These are typed worked answers. The dated learner confirmation below resolves Section 3 paper tracing; other paper work and learner wording remain separate.
+**Practice note:** These are typed worked answers and AI-assisted explanation drafts prepared at Inuka's request. Section 3 paper tracing is confirmed below; the other paper tasks are not claimed as completed by typing these answers.
 
 ## Learner confirmation — 2026-11-25
 
@@ -116,4 +116,4 @@ Inuka explicitly confirmed personal completion of the paper traces. This resolve
 - [ ] Confirm completion of the other paper worksheet tasks (Sections 1, 2, 4 and 5).
 - [ ] Supply or review the three Explain It responses for the learner own-word requirement.
 
-The paper-trace confirmation does not attest to all other paper work or to authorship of the generated explanations.
+The paper-trace confirmation does not attest to the remaining paper tasks. The three requested explanations above are supplied as AI-assisted responses; they are not represented as independently learner-authored wording.
